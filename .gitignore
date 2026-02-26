@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# Runtime outputs
+reports/metrics_summary.json
+
+# Raw data file not committed
+data/raw/engine.csv
